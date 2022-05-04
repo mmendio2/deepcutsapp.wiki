@@ -25,8 +25,6 @@ Search.js- After a movie is searched for via the search bar, it takes that movie
 it sets the results into a new list that displays the current result on the search page
 it updates to the new movie when the new movie button is pressed
 
-Index.js- renders both the home page and the search page
-
 Components:
 
 Footer.js- creates the footer
@@ -38,3 +36,5 @@ it filters through the movie database based on what you have typed in search bar
 it displays the list into a seeable interactable table under the search bar (handleFilter)
 it has the clear search button(an ‘x’) that clears the search bar (clearInput)
 when an item in the list is clicked it brings you to the new page that displays the recommendations based on that movie (under the comment " // html ouput ")
+
+api/routes/Index.js- renders both the home page and the search page
