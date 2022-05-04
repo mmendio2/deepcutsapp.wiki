@@ -17,14 +17,15 @@ having a random movie search(Google’s “I’m feeling lucky”)
 having a list of the top ten movies that have been searched or popular movies that many people know about
 Navigation of the code and descriptions
 
-App.js- basic code for routing to the home page
+App.js- basic code for routing to the home page and search page
 
-Home.js- creates the layout of the homepage
+Home.js- creates the layout of the homepage, includes logo and colors, and also displays search bar
 
-Search.js- it is the code that is running while you are typing in the search bar. this code is what gets the list of all the movies that have whatever 
-you are typing and then returns the items
+Search.js- After a movie is searched for via the search bar, it takes that movie and goes through the database and finds all movies that are within certain parameters based on the movies parameters itself. 
+it sets the results into a new list that displays the current result on the search page
+it updates to the new movie when the new movie button is pressed
 
-Index.js- needs to be filled in
+Index.js- renders both the home page and the search page
 
 Components:
 
@@ -32,7 +33,8 @@ Footer.js- creates the footer
 
 Header.js- creates the header
 
-SearchBar.js- it makes the filter of the all items that have what you have typed into a list
-it displays the list into a seeable interactable table under the search bar
-it has the clear search button(an ‘x’) that clears the search bar
-when an item in the list is clicked it brings you to the new page that displays the recommendations based on that movie
+SearchBar.js- 
+it filters through the movie database based on what you have typed in search bar, only movies with the sub-sting will show up (handlefilter)
+it displays the list into a seeable interactable table under the search bar (handleFilter)
+it has the clear search button(an ‘x’) that clears the search bar (clearInput)
+when an item in the list is clicked it brings you to the new page that displays the recommendations based on that movie (under the comment " // html ouput ")
