@@ -1,4 +1,4 @@
-Clone the project and run 
+Clone the project in whatever way you see fit and run 
 ```
 npm install
 ```
