@@ -6,9 +6,5 @@ One way to test is by running an api call on '21 Jump Street'. The console shoul
 
 Each entry in the total recommendation array should consist of an array 5 separate items.
 
-## Testing Priority
-Click 
-
-### High Value Features
-
-### Basic React
+## Unit Testing
+We have basic unit testing for the front end, mainly testing to see if the component search bar renders. 
