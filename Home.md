@@ -44,3 +44,6 @@ when an item in the list is clicked it brings you to the new page that displays 
 
 ### api/routes/Index.js
 Renders both the home page and the search page
+
+# User Stories and current Task Board
+[[https://github.com/mmendio2/deepcutsapp/blob/ecbe0a92251c1ec33e32e040dd1295ad010bdbc8/resources/user-stories-deepcuts.jpg]]
