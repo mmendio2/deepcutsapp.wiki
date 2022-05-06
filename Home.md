@@ -3,7 +3,7 @@ Welcome to the deepcuts wiki!
 Original idea: Create a home webpage that allows users to search for movies and has a logo
 
 Class Diagram:
-[[resources/class-diagram-deepcuts.png]]
+[[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/class-diagram-deepcuts.png]]
 Diagram of the home page
 
 actual home page
