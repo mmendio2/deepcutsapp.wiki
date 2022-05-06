@@ -5,7 +5,7 @@ deepcuts is a site that allows people to get movie recommendations based on a mo
 Original idea: Create a home webpage that allows users to search for movies and has a logo
 
 
-# Diagrams!
+# Diagrams
 
 ## Class Diagram:
 
