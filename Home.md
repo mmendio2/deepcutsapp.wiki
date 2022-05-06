@@ -9,6 +9,7 @@ Class Diagram:
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/class-diagram-deepcuts.png]]
 
 Use Case Diagram:
+
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/use-case-deepcuts.png]]
 
 
