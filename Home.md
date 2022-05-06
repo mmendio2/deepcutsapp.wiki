@@ -7,22 +7,22 @@ Original idea: Create a home webpage that allows users to search for movies and 
 
 # Diagrams
 
-## Class Diagram:
+## Class Diagram
 
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/class-diagram-deepcuts.png]]
 
-## Use Case Diagram:
+## Use Case Diagram
 
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/use-case-deepcuts.png]]
 
-# Possible extensions: 
+# Possible extensions
 Extensions include have a logging feature that would be added to the home page when someone is logged in
 having a random movie search(Google’s “I’m feeling lucky”)
 having a list of the top ten movies that have been searched or popular movies that many people know about.
 
 
 # Description of Code
-## Navigation of the code and descriptions
+## Navigation
 
 ### App.js
 Basic code for routing to the home page and search page
@@ -35,7 +35,7 @@ After a movie is searched for via the search bar, it takes that movie and goes t
 it sets the results into a new list that displays the current result on the search page
 it updates to the new movie when the new movie button is pressed
 
-## Components:
+## Components
 
 
 ### SearchBar.js- 
