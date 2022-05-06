@@ -11,7 +11,11 @@ Class Diagram:
 
 Use Case Diagram:
 
-[[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/use-case-deepcuts.png]]
+[[
+<center>
+https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/use-case-deepcuts.png
+</center>
+]]
 
 
 Possible extensions: extensions include have a logging feature that would be added to the home page when someone is logged in
