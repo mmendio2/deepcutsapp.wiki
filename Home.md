@@ -27,9 +27,6 @@ it updates to the new movie when the new movie button is pressed
 
 Components:
 
-Footer.js- creates the footer
-
-Header.js- creates the header
 
 SearchBar.js- 
 it filters through the movie database based on what you have typed in search bar, only movies with the sub-sting will show up (handlefilter)
