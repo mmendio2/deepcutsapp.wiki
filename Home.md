@@ -6,19 +6,13 @@ Original idea: Create a home webpage that allows users to search for movies and 
 DIAGRAMS!
 
 Class Diagram:
+
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/class-diagram-deepcuts.png]]
 
 Use Case Diagram:
 
 [[https://github.com/mmendio2/deepcutsapp/blob/1d85df4d1c68996315e2ce10e702e2df908b8e25/resources/use-case-deepcuts.png]]
 
-
-
-The results page: it would be a page of all the results of the movie search, it would have a side bar of filters that can be used.
-
-Diagram of the results page
-
-actual results page
 
 Possible extensions: extensions include have a logging feature that would be added to the home page when someone is logged in
 having a random movie search(Google’s “I’m feeling lucky”)
