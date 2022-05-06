@@ -1,9 +1,11 @@
 Welcome to the deepcuts wiki!
 
+deepcuts is a site that allows people to get movie recommendations based on a movie they like using Letterboxd data.
+
 Original idea: Create a home webpage that allows users to search for movies and has a logo
 
 
-# DIAGRAMS!
+# Diagrams!
 
 ## Class Diagram:
 
