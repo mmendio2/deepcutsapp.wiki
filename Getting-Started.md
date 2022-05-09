@@ -12,7 +12,7 @@ Run
 npm start
 ```
 
-To start the localhost for testing purposes.
+to start the localhost for testing purposes.
 
 ## Environmental Variables
 Variables for the database connection are hidden (for obvious reasons). You shouldn't need them to make changes to the front end. The maintenance team and any other team members should have access to the heroku dashboard, in which they can see the env variables.
