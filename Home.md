@@ -32,7 +32,7 @@ Creates the layout of the homepage, includes logo and colors, and also displays 
 
 ### Search.js
 After a movie is searched for via the search bar, it takes that movie and goes through the database and finds all movies that are within certain parameters based on the movies parameters itself. 
-it sets the results into a new list that displays the current result on the search page
+It sets the results into a new list that displays the current result on the search page
 it updates to the new movie when the new movie button is pressed
 
 ## Components
