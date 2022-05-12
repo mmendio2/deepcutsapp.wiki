@@ -17,7 +17,7 @@ deepcuts is a site that allows people to get movie recommendations based on a mo
 Extensions include have a logging feature that would be added to the home page when someone is logged in, having a random movie search(Google’s “I’m feeling lucky”), and having a list of the top ten movies that have been searched or popular movies that many people know about.
 
 
-# Description of Code
+# Description of Code - FrontEnd
 ## Navigation
 
 ### App.js
@@ -39,6 +39,9 @@ Filters through the movie database based on what you have typed in search bar, o
 It displays the list into a see-able interactable table under the search bar (handleFilter) and has the clear search button(an ‘x’) that clears the search bar (clearInput). When an item in the list is clicked it brings you to the new page that displays the recommendations based on that movie (under the comment " // html ouput ").
 
 
+# Description of Code - BackEnd:
+## server.js
+The remote backend, which is connected to heroku and my ClearDB. You should be able to always run using the remote back-end.
 
 
 # User Stories and current Task Board
