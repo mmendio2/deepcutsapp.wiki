@@ -36,7 +36,7 @@ Renders both the home page and the search page.
 
 ### SearchBar.js- 
 Filters through the movie database based on what you have typed in search bar, only movies with the sub-sting will show up (handlefilter).
-It displays the list into a see-able interactable table under the search bar (handleFilter) and has the clear search button(an ‘x’) that clears the search bar (clearInput). When an item in the list is clicked it brings you to the new page that displays the recommendations based on that movie (under the comment " // html ouput ").
+It uses the Autocomplete component from Material UI to asynchronously load all possible search result matches. When an item in the list is clicked or selected via the enter key, it brings you to the new page that displays the recommendations based on that movie (under the comment " // html ouput ").
 
 
 # Description of Code - BackEnd:
